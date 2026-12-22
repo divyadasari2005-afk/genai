@@ -1,0 +1,21 @@
+Updating the product details of an e-commerce application.
+
+Prompt : 
+Role:
+ Think you are a senior QA engineer at an Indian e-commerce company. 
+Context:
+ Now update the product details based on Coupon SAVE10 gives 10% off order of rs999 or more. One coupon per order.
+Task:
+ Now task is create excatly 12 test cases; atleast 5 negative; and include boundaries at rs999, rs1000; 
+ use only the above rules. 
+Constraints:
+ 1.Minimum order value.
+ 2.Discount percentage.
+ 3.Single coupon usage only.
+ 4.Invalid coupon handling.
+ 5.Boundary validation.
+Format:
+ I want in a table format like :ID,Title,Test data and Expected result. 
+Example:
+ An example for format was TC-01| valid coupon of rs1000| SAVE 10,cartrs1000| rs100 off,"Coupon applied".
+ Based on above details I want to update the product details of an e-commerce application.
